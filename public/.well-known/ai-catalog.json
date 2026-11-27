@@ -1,0 +1,77 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Acme Syndicate Operations",
+    "identifier": "did:web:acme.syndicate",
+    "documentationUrl": "https://acme.syndicate/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:acme.syndicate:mcp:ordnance",
+      "displayName": "Orbital Ordnance Controller",
+      "type": "application/mcp-server-card+json",
+      "url": "https://acme.syndicate/api/mcp/ordnance.json",
+      "version": "1.0.0",
+      "description": "Model Context Protocol card interface for querying satellite coordinates and kinetic rod deployment.",
+      "capabilities": [
+        "QueryTargetCoordinates",
+        "CalculateTrajectoryYield",
+        "DispatchKineticRod"
+      ],
+      "representativeQueries": [
+        "check orbital alignment over metropolis coordinates",
+        "dispatch kinetic tungsten strike to target grid",
+        "verify satellite telemetry and yield status"
+      ],
+      "tags": [
+        "kinetic",
+        "orbital",
+        "tactical"
+      ]
+    },
+    {
+      "identifier": "urn:air:acme.syndicate:agent:caldera-ops",
+      "displayName": "Caldera Facility Autonomous Guard",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://acme.syndicate/agents/caldera-ops.json",
+      "version": "1.0.0",
+      "description": "Autonomous security agent monitoring geothermal blast valves, laser grid integrity, and captive confinement containment.",
+      "capabilities": [
+        "EngageBlastShields",
+        "FlushPerimeterVents",
+        "SilenceCaptiveAudio"
+      ],
+      "representativeQueries": [
+        "activate lockdown sequence across sector 4",
+        "vent subterranean exhaust channels",
+        "override intruder containment protocol"
+      ],
+      "tags": [
+        "security",
+        "defense",
+        "containment"
+      ]
+    },
+    {
+      "identifier": "urn:air:acme.syndicate:skill:ransom-negotiator",
+      "displayName": "Ransom Demand Formulation Skill",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://acme.syndicate/docs/skills/negotiator.md",
+      "version": "1.0.0",
+      "description": "Executable markdown skill defining the rules of extortion, ultimatum delivery deadlines, and untraceable bullion routing.",
+      "capabilities": [
+        "DraftUltimatumNotice",
+        "ValidateOffshoreEscrow"
+      ],
+      "representativeQueries": [
+        "draft extortion terms for sovereign debt cancellation",
+        "generate untraceable bullion drop coordinates"
+      ],
+      "tags": [
+        "negotiations",
+        "finance",
+        "black-ops"
+      ]
+    }
+  ]
+}

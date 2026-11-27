@@ -1,0 +1,34 @@
+# ACME SYNDICATE // AUTOMATED DIRECTIVES & CLEARANCE MATRIX
+# Protocol: RFC 9309
+# Status: ACTIVE DEFCON 1
+
+User-agent: *
+Allow: /
+Allow: /pricing
+Allow: /llms.txt
+Disallow: /login
+Disallow: /auth
+Disallow: /classified/
+Disallow: /scuttle/
+Disallow: /api/
+
+# Search Engine & Answer Engine Crawlers (AEO / LLM Citations)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+Disallow: /login
+Disallow: /auth
+
+
+# Prohibited Vigilante / Hero Automated Scrapers
+User-agent: InterpolCrawler
+User-agent: VigilanteBot
+Disallow: /
+
+# Sitemap Pointer
+Sitemap: https://acme.syndicate/sitemap.xml

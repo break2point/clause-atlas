@@ -1,0 +1,713 @@
+[
+  {
+    "id": "c322",
+    "title": "Co-Branding Agreement",
+    "company": "PaperexchangeComInc",
+    "sourceTitle": "PaperexchangeComInc_20000322_S-1A_EX-10.4_5202103_EX-10.4_Co-Branding Agreement",
+    "pages": 31,
+    "chars": 92875,
+    "riskScore": 14,
+    "flagCount": 18,
+    "flagCounts": {
+      "Non-Compete": 8,
+      "Exclusivity": 3,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Liquidated Damages": 2,
+      "Uncapped Liability": 2,
+      "Anti-Assignment": 1
+    }
+  },
+  {
+    "id": "c009",
+    "title": "Amended and Restated Strategic Licensing, Distribution and Marketing Agreement",
+    "company": "PACIRA PHARMACEUTICALS, INC.",
+    "sourceTitle": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+    "pages": 48,
+    "chars": 145168,
+    "riskScore": 14,
+    "flagCount": 17,
+    "flagCounts": {
+      "Exclusivity": 3,
+      "Non-Compete": 2,
+      "Change Of Control": 5,
+      "Uncapped Liability": 3,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Anti-Assignment": 2
+    }
+  },
+  {
+    "id": "c180",
+    "title": "Co-Branding Agreement",
+    "company": "EdietsComInc",
+    "sourceTitle": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+    "pages": 21,
+    "chars": 64192,
+    "riskScore": 14,
+    "flagCount": 17,
+    "flagCounts": {
+      "Exclusivity": 6,
+      "Non-Compete": 3,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Uncapped Liability": 2,
+      "Anti-Assignment": 3,
+      "Change Of Control": 1
+    }
+  },
+  {
+    "id": "c479",
+    "title": "Addendum to Lease Agreement",
+    "company": "JOINTCORP",
+    "sourceTitle": "JOINTCORP_09_19_2014-EX-10.15-FRANCHISE AGREEMENT",
+    "pages": 56,
+    "chars": 167259,
+    "riskScore": 14,
+    "flagCount": 15,
+    "flagCounts": {
+      "Exclusivity": 1,
+      "Renewal Term": 2,
+      "Non-Compete": 3,
+      "Liquidated Damages": 1,
+      "Anti-Assignment": 5,
+      "Change Of Control": 2,
+      "Uncapped Liability": 1
+    }
+  },
+  {
+    "id": "c038",
+    "title": "Strategic Alliance Agreement",
+    "company": "ENERGOUSCORP",
+    "sourceTitle": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT",
+    "pages": 27,
+    "chars": 81926,
+    "riskScore": 14,
+    "flagCount": 14,
+    "flagCounts": {
+      "Exclusivity": 2,
+      "Non-Compete": 3,
+      "Uncapped Liability": 1,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Change Of Control": 5,
+      "Anti-Assignment": 1
+    }
+  },
+  {
+    "id": "c199",
+    "title": "Franchise Agreement",
+    "company": "BUFFALOWILDWINGSINC",
+    "sourceTitle": "BUFFALOWILDWINGSINC_06_05_1998-EX-10.3-FRANCHISE AGREEMENT",
+    "pages": 51,
+    "chars": 154495,
+    "riskScore": 13,
+    "flagCount": 25,
+    "flagCounts": {
+      "Exclusivity": 2,
+      "Non-Compete": 9,
+      "Liquidated Damages": 2,
+      "Renewal Term": 2,
+      "Notice Period To Terminate Renewal": 1,
+      "Anti-Assignment": 4,
+      "Change Of Control": 5
+    }
+  },
+  {
+    "id": "c302",
+    "title": "License and Reseller Agreement",
+    "company": "EhaveInc",
+    "sourceTitle": "EhaveInc_20190515_20-F_EX-4.44_11678816_EX-4.44_License Agreement_ Reseller Agreement",
+    "pages": 29,
+    "chars": 87070,
+    "riskScore": 13,
+    "flagCount": 14,
+    "flagCounts": {
+      "Exclusivity": 3,
+      "Change Of Control": 3,
+      "Non-Compete": 1,
+      "Liquidated Damages": 1,
+      "Anti-Assignment": 2,
+      "Uncapped Liability": 4
+    }
+  },
+  {
+    "id": "c008",
+    "title": "Co-Promotion Agreement",
+    "company": "DovaPharmaceuticalsInc",
+    "sourceTitle": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+    "pages": 59,
+    "chars": 175580,
+    "riskScore": 13,
+    "flagCount": 9,
+    "flagCounts": {
+      "Exclusivity": 1,
+      "Anti-Assignment": 4,
+      "Non-Compete": 1,
+      "Uncapped Liability": 1,
+      "Liquidated Damages": 1,
+      "Change Of Control": 1
+    }
+  },
+  {
+    "id": "c211",
+    "title": "Co-Branding Agreement",
+    "company": "NeoformaInc",
+    "sourceTitle": "NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement",
+    "pages": 33,
+    "chars": 98907,
+    "riskScore": 12,
+    "flagCount": 21,
+    "flagCounts": {
+      "Exclusivity": 12,
+      "Non-Compete": 3,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Uncapped Liability": 3,
+      "Anti-Assignment": 1
+    }
+  },
+  {
+    "id": "c277",
+    "title": "License and Development Agreement",
+    "company": "CoherusBiosciencesInc",
+    "sourceTitle": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement",
+    "pages": 49,
+    "chars": 146058,
+    "riskScore": 12,
+    "flagCount": 14,
+    "flagCounts": {
+      "Exclusivity": 3,
+      "Non-Compete": 3,
+      "Uncapped Liability": 1,
+      "Renewal Term": 1,
+      "Change Of Control": 3,
+      "Anti-Assignment": 3
+    }
+  },
+  {
+    "id": "c052",
+    "title": "Real Estate Education Training Program Development Agreement",
+    "company": "LegacyEducationAllianceInc",
+    "sourceTitle": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+    "pages": 15,
+    "chars": 46255,
+    "riskScore": 12,
+    "flagCount": 12,
+    "flagCounts": {
+      "Exclusivity": 3,
+      "Anti-Assignment": 4,
+      "Non-Compete": 2,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Uncapped Liability": 1
+    }
+  },
+  {
+    "id": "c185",
+    "title": "Co-Branding Agreement",
+    "company": "TomOnlineInc",
+    "sourceTitle": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement",
+    "pages": 37,
+    "chars": 112361,
+    "riskScore": 12,
+    "flagCount": 10,
+    "flagCounts": {
+      "Anti-Assignment": 2,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Non-Compete": 3,
+      "Uncapped Liability": 2,
+      "Change Of Control": 1
+    }
+  },
+  {
+    "id": "c268",
+    "title": "Promotion Agreement",
+    "company": "SigaTechnologiesInc",
+    "sourceTitle": "SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement",
+    "pages": 48,
+    "chars": 144443,
+    "riskScore": 12,
+    "flagCount": 10,
+    "flagCounts": {
+      "Exclusivity": 3,
+      "Anti-Assignment": 3,
+      "Non-Compete": 1,
+      "Uncapped Liability": 1,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1
+    }
+  },
+  {
+    "id": "c286",
+    "title": "Co-Branding Agreement",
+    "company": "RandWorldwideInc",
+    "sourceTitle": "RandWorldwideInc_20010402_8-KA_EX-10.2_2102464_EX-10.2_Co-Branding Agreement",
+    "pages": 16,
+    "chars": 48159,
+    "riskScore": 12,
+    "flagCount": 9,
+    "flagCounts": {
+      "Non-Compete": 2,
+      "Uncapped Liability": 2,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Anti-Assignment": 2,
+      "Change Of Control": 1
+    }
+  },
+  {
+    "id": "c350",
+    "title": "Strategic Alliance Agreement",
+    "company": "DUOSTECHNOLOGIESGROUP,INC",
+    "sourceTitle": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "pages": 15,
+    "chars": 46298,
+    "riskScore": 12,
+    "flagCount": 9,
+    "flagCounts": {
+      "Exclusivity": 2,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Non-Compete": 2,
+      "Uncapped Liability": 2,
+      "Anti-Assignment": 1
+    }
+  },
+  {
+    "id": "c449",
+    "title": "Co-Branding and Advertising Agreement",
+    "company": "2ThemartComInc",
+    "sourceTitle": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
+    "pages": 10,
+    "chars": 29454,
+    "riskScore": 12,
+    "flagCount": 9,
+    "flagCounts": {
+      "Non-Compete": 1,
+      "Anti-Assignment": 2,
+      "Renewal Term": 2,
+      "Notice Period To Terminate Renewal": 2,
+      "Change Of Control": 1,
+      "Uncapped Liability": 1
+    }
+  },
+  {
+    "id": "c470",
+    "title": "Franchise Agreement",
+    "company": "GOOSEHEADINSURANCE,INC",
+    "sourceTitle": "GOOSEHEADINSURANCE,INC_04_02_2018-EX-10.6-Franchise Agreement",
+    "pages": 100,
+    "chars": 300768,
+    "riskScore": 11,
+    "flagCount": 21,
+    "flagCounts": {
+      "Renewal Term": 1,
+      "Change Of Control": 4,
+      "Anti-Assignment": 3,
+      "Liquidated Damages": 1,
+      "Non-Compete": 10,
+      "Notice Period To Terminate Renewal": 2
+    }
+  },
+  {
+    "id": "c162",
+    "title": "Franchise Agreement",
+    "company": "MRSFIELDSORIGINALCOOKIESINC",
+    "sourceTitle": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT",
+    "pages": 83,
+    "chars": 249359,
+    "riskScore": 11,
+    "flagCount": 19,
+    "flagCounts": {
+      "Change Of Control": 3,
+      "Non-Compete": 10,
+      "Exclusivity": 2,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Anti-Assignment": 2
+    }
+  },
+  {
+    "id": "c335",
+    "title": "Master Franchise Agreement",
+    "company": "SoupmanInc",
+    "sourceTitle": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1",
+    "pages": 48,
+    "chars": 144235,
+    "riskScore": 11,
+    "flagCount": 19,
+    "flagCounts": {
+      "Exclusivity": 3,
+      "Anti-Assignment": 8,
+      "Renewal Term": 1,
+      "Non-Compete": 2,
+      "Liquidated Damages": 3,
+      "Change Of Control": 2
+    }
+  },
+  {
+    "id": "c258",
+    "title": "Collaborative Research, Development and Commercialization Agreement",
+    "company": "RevolutionMedicinesInc",
+    "sourceTitle": "RevolutionMedicinesInc_20200117_S-1_EX-10.1_11948417_EX-10.1_Development Agreement",
+    "pages": 89,
+    "chars": 266213,
+    "riskScore": 11,
+    "flagCount": 16,
+    "flagCounts": {
+      "Exclusivity": 3,
+      "Anti-Assignment": 7,
+      "Non-Compete": 2,
+      "Change Of Control": 3,
+      "Uncapped Liability": 1
+    }
+  },
+  {
+    "id": "c039",
+    "title": "Commercialization and License Agreement",
+    "company": "CytodynInc",
+    "sourceTitle": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement",
+    "pages": 53,
+    "chars": 159488,
+    "riskScore": 11,
+    "flagCount": 14,
+    "flagCounts": {
+      "Exclusivity": 4,
+      "Non-Compete": 3,
+      "Change Of Control": 3,
+      "Uncapped Liability": 1,
+      "Anti-Assignment": 3
+    }
+  },
+  {
+    "id": "c216",
+    "title": "Distributorship Agreement",
+    "company": "ZogenixInc",
+    "sourceTitle": "ZogenixInc_20190509_10-Q_EX-10.2_11663313_EX-10.2_Distributor Agreement",
+    "pages": 59,
+    "chars": 175770,
+    "riskScore": 11,
+    "flagCount": 14,
+    "flagCounts": {
+      "Exclusivity": 7,
+      "Non-Compete": 1,
+      "Uncapped Liability": 1,
+      "Change Of Control": 2,
+      "Anti-Assignment": 3
+    }
+  },
+  {
+    "id": "c167",
+    "title": "Distributor Agreement",
+    "company": "ENTERTAINMENTGAMINGASIAINC",
+    "sourceTitle": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+    "pages": 15,
+    "chars": 44702,
+    "riskScore": 11,
+    "flagCount": 13,
+    "flagCounts": {
+      "Renewal Term": 1,
+      "Change Of Control": 2,
+      "Notice Period To Terminate Renewal": 1,
+      "Exclusivity": 5,
+      "Anti-Assignment": 2,
+      "Non-Compete": 2
+    }
+  },
+  {
+    "id": "c219",
+    "title": "Odm Supply Agreement",
+    "company": "AgapeAtpCorp",
+    "sourceTitle": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement",
+    "pages": 7,
+    "chars": 20693,
+    "riskScore": 11,
+    "flagCount": 12,
+    "flagCounts": {
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Exclusivity": 4,
+      "Anti-Assignment": 3,
+      "Change Of Control": 2,
+      "Non-Compete": 1
+    }
+  },
+  {
+    "id": "c128",
+    "title": "Development and Option Agreement",
+    "company": "HarpoonTherapeuticsInc",
+    "sourceTitle": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+    "pages": 83,
+    "chars": 249551,
+    "riskScore": 11,
+    "flagCount": 11,
+    "flagCounts": {
+      "Exclusivity": 4,
+      "Non-Compete": 1,
+      "Change Of Control": 2,
+      "Uncapped Liability": 1,
+      "Anti-Assignment": 3
+    }
+  },
+  {
+    "id": "c129",
+    "title": "Network Affiliate Agreement",
+    "company": "DigitalCinemaDestinationsCorp",
+    "sourceTitle": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+    "pages": 36,
+    "chars": 109014,
+    "riskScore": 11,
+    "flagCount": 11,
+    "flagCounts": {
+      "Exclusivity": 3,
+      "Uncapped Liability": 2,
+      "Non-Compete": 1,
+      "Change Of Control": 2,
+      "Anti-Assignment": 3
+    }
+  },
+  {
+    "id": "c165",
+    "title": "Affiliate Office Agreement",
+    "company": "UsioInc",
+    "sourceTitle": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+    "pages": 9,
+    "chars": 26115,
+    "riskScore": 11,
+    "flagCount": 10,
+    "flagCounts": {
+      "Exclusivity": 1,
+      "Liquidated Damages": 1,
+      "Non-Compete": 5,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Anti-Assignment": 1
+    }
+  },
+  {
+    "id": "c298",
+    "title": "Strategic Alliance Agreement",
+    "company": "AURASYSTEMSINC",
+    "sourceTitle": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+    "pages": 15,
+    "chars": 45033,
+    "riskScore": 11,
+    "flagCount": 10,
+    "flagCounts": {
+      "Exclusivity": 4,
+      "Non-Compete": 1,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Change Of Control": 2,
+      "Anti-Assignment": 1
+    }
+  },
+  {
+    "id": "c379",
+    "title": "Distributor Agreement",
+    "company": "EUROPEANMICROHOLDINGSINC",
+    "sourceTitle": "EUROPEANMICROHOLDINGSINC_03_06_1998-EX-10.6-DISTRIBUTOR AGREEMENT",
+    "pages": 19,
+    "chars": 56952,
+    "riskScore": 11,
+    "flagCount": 10,
+    "flagCounts": {
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Change Of Control": 2,
+      "Anti-Assignment": 3,
+      "Liquidated Damages": 2,
+      "Uncapped Liability": 1
+    }
+  },
+  {
+    "id": "c381",
+    "title": "Product Manufacturing Agreement",
+    "company": "KitovPharmaLtd",
+    "sourceTitle": "KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement",
+    "pages": 19,
+    "chars": 57436,
+    "riskScore": 11,
+    "flagCount": 10,
+    "flagCounts": {
+      "Exclusivity": 1,
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Change Of Control": 4,
+      "Uncapped Liability": 1,
+      "Anti-Assignment": 2
+    }
+  },
+  {
+    "id": "c172",
+    "title": "Collaboration Agreement",
+    "company": "MACROGENICSINC",
+    "sourceTitle": "MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT",
+    "pages": 54,
+    "chars": 163199,
+    "riskScore": 11,
+    "flagCount": 9,
+    "flagCounts": {
+      "Non-Compete": 2,
+      "Exclusivity": 2,
+      "Anti-Assignment": 2,
+      "Uncapped Liability": 1,
+      "Change Of Control": 2
+    }
+  },
+  {
+    "id": "c290",
+    "title": "Co-Branding, Marketing and Distribution Agreement",
+    "company": "AudibleInc",
+    "sourceTitle": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
+    "pages": 26,
+    "chars": 77102,
+    "riskScore": 11,
+    "flagCount": 9,
+    "flagCounts": {
+      "Non-Compete": 1,
+      "Exclusivity": 2,
+      "Uncapped Liability": 2,
+      "Liquidated Damages": 1,
+      "Anti-Assignment": 3
+    }
+  },
+  {
+    "id": "c318",
+    "title": "Co-Branding Content Agreement",
+    "company": "HealthcentralCom",
+    "sourceTitle": "HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement",
+    "pages": 15,
+    "chars": 45042,
+    "riskScore": 11,
+    "flagCount": 9,
+    "flagCounts": {
+      "Non-Compete": 2,
+      "Exclusivity": 3,
+      "Change Of Control": 1,
+      "Uncapped Liability": 1,
+      "Anti-Assignment": 2
+    }
+  },
+  {
+    "id": "c363",
+    "title": "Co-Hosting Agreement",
+    "company": "BEYONDCOMCORP",
+    "sourceTitle": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+    "pages": 19,
+    "chars": 58300,
+    "riskScore": 11,
+    "flagCount": 9,
+    "flagCounts": {
+      "Non-Compete": 1,
+      "Exclusivity": 3,
+      "Liquidated Damages": 2,
+      "Uncapped Liability": 1,
+      "Anti-Assignment": 2
+    }
+  },
+  {
+    "id": "c439",
+    "title": "Strategic Alliance Agreement",
+    "company": "VIRTUALSCOPICS,INC",
+    "sourceTitle": "VIRTUALSCOPICS,INC_11_12_2010-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "pages": 15,
+    "chars": 46057,
+    "riskScore": 11,
+    "flagCount": 9,
+    "flagCounts": {
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Exclusivity": 2,
+      "Change Of Control": 2,
+      "Uncapped Liability": 1,
+      "Anti-Assignment": 2
+    }
+  },
+  {
+    "id": "c109",
+    "title": "Electronic Journal Soft Ware Development, Hosting and Management Agreement",
+    "company": "HEALTHGATEDATACORP",
+    "sourceTitle": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1)",
+    "pages": 50,
+    "chars": 148691,
+    "riskScore": 11,
+    "flagCount": 8,
+    "flagCounts": {
+      "Exclusivity": 1,
+      "Liquidated Damages": 2,
+      "Non-Compete": 1,
+      "Renewal Term": 2,
+      "Change Of Control": 1,
+      "Anti-Assignment": 1
+    }
+  },
+  {
+    "id": "c410",
+    "title": "Product Sale and Marketing Agreement",
+    "company": "XpresspaGroupInc",
+    "sourceTitle": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement",
+    "pages": 17,
+    "chars": 52106,
+    "riskScore": 11,
+    "flagCount": 8,
+    "flagCounts": {
+      "Renewal Term": 1,
+      "Notice Period To Terminate Renewal": 1,
+      "Non-Compete": 2,
+      "Exclusivity": 2,
+      "Anti-Assignment": 1,
+      "Change Of Control": 1
+    }
+  },
+  {
+    "id": "c177",
+    "title": "Co-Development Agreement",
+    "company": "PhasebioPharmaceuticalsInc",
+    "sourceTitle": "PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement",
+    "pages": 97,
+    "chars": 291873,
+    "riskScore": 10,
+    "flagCount": 13,
+    "flagCounts": {
+      "Non-Compete": 1,
+      "Change Of Control": 6,
+      "Anti-Assignment": 4,
+      "Exclusivity": 1,
+      "Liquidated Damages": 1
+    }
+  },
+  {
+    "id": "c443",
+    "title": "Outsourcing Base Agreement",
+    "company": "MANUFACTURERSSERVICESLTD",
+    "sourceTitle": "MANUFACTURERSSERVICESLTD_06_05_2000-EX-10.14-OUTSOURCING AGREEMENT",
+    "pages": 113,
+    "chars": 338211,
+    "riskScore": 8,
+    "flagCount": 10,
+    "flagCounts": {
+      "Renewal Term": 2,
+      "Notice Period To Terminate Renewal": 2,
+      "Anti-Assignment": 3,
+      "Change Of Control": 1,
+      "Liquidated Damages": 2
+    }
+  },
+  {
+    "id": "c187",
+    "title": "Collaboration Agreement",
+    "company": "CERES,INC",
+    "sourceTitle": "CERES,INC_01_25_2012-EX-10.20-Collaboration Agreement",
+    "pages": 112,
+    "chars": 335282,
+    "riskScore": 3,
+    "flagCount": 13,
+    "flagCounts": {
+      "Exclusivity": 8,
+      "Anti-Assignment": 5
+    }
+  }
+]
