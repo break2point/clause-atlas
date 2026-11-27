@@ -1,4 +1,4 @@
-import { Suspense, use, useCallback, useEffect, useMemo } from "react";
+import { Suspense, use, useCallback, useEffect, useMemo, useRef } from "react";
 import { Link, useParams, useSearchParams } from "wouter";
 import { loadContract } from "../data/api";
 import { NaiveContractText } from "../components/NaiveContractText";
@@ -7,6 +7,8 @@ import { VirtualContractText } from "../components/VirtualContractText";
 import { Minimap } from "../components/Minimap";
 import { useViewer } from "../state/viewer";
 import { ClausePanel } from "../components/ClausePanel";
+import { useFlagKeys } from "../hooks/useFlagKeys";
+import { CATEGORY_BY_ID } from "../categories";
 
 export function ContractPage() {
   const { id } = useParams<{ id: string }>();
@@ -63,6 +65,8 @@ function ContractContent({ id }: { id: string }) {
     [setSearchParams],
   );
 
+  useFlagKeys(contract, selectedFlag, selectFlag);
+
   // Scroll to the selected flag, but only if it's not already on screen,
   // so clicking a visible highlight doesn't make the page jump
   const scrollToParagraph = useViewer((s) => s.scrollToParagraph);
@@ -77,6 +81,18 @@ function ContractContent({ id }: { id: string }) {
     }
   }, [selectedFlag, scrollToParagraph]);
 
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    headingRef.current?.focus();
+  }, [id]);
+
+  const announcement = selectedFlag
+    ? `Flag ${contract.flags.indexOf(selectedFlag) + 1} of ${contract.flags.length}: ${
+        CATEGORY_BY_ID.get(selectedFlag.category)?.label ??
+        selectedFlag.category
+      }`
+    : "";
+
   return (
     <article>
       <Link
@@ -85,7 +101,17 @@ function ContractContent({ id }: { id: string }) {
       >
         ← Portfolio
       </Link>
-      <h1 className="mt-2 text-2xl font-semibold">{summary.title}</h1>
+      <h1
+        ref={headingRef}
+        tabIndex={-1}
+        className="mt-2 text-2xl font-semibold outline-none"
+      >
+        {summary.title}
+      </h1>
+      {/* Always in the page, so changes to its text get announced */}
+      <p aria-live="polite" className="sr-only">
+        {announcement}
+      </p>
       <p className="mb-6 text-sm text-zinc-600">
         {summary.company} · ~{summary.pages} pages · {summary.flagCount} flags ·
         risk score {summary.riskScore}
@@ -110,8 +136,6 @@ function ContractContent({ id }: { id: string }) {
           )}
         </div>
         <aside className="lg:sticky lg:top-20 lg:self-start">
-          {/* Minimap (M5) and clause panel (M6) go here */}
-
           <ClausePanel
             contract={contract}
             flag={selectedFlag}

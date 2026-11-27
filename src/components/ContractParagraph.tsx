@@ -32,6 +32,7 @@ export const ContractParagraph = memo(function ContractParagraph({
         return (
           <mark
             key={i}
+            tabIndex={-1}
             data-flag-ids={seg.flagIds.join(" ")}
             className={[
               "cursor-pointer rounded-sm text-inherit underline underline-offset-4",
@@ -39,6 +40,7 @@ export const ContractParagraph = memo(function ContractParagraph({
               style,
               selected ? "ring-2 ring-blue-700" : "",
               allDismissed ? "bg-transparent opacity-50" : "",
+              "focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-700",
             ].join(" ")}
           >
             {seg.text}

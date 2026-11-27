@@ -126,7 +126,11 @@ export function ClausePanel({ contract, flag, onSelect }: Props) {
           Next →
         </button>
       </div>
-
+      <p className="mb-2 text-xs text-zinc-600">
+        Keyboard: <kbd className="rounded border px-1">n</kbd> next ·{" "}
+        <kbd className="rounded border px-1">p</kbd> previous ·{" "}
+        <kbd className="rounded border px-1">Esc</kbd> close
+      </p>
       {progress}
     </section>
   );
