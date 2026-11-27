@@ -3,6 +3,8 @@ import { Link, useParams, useSearchParams } from "wouter";
 import { loadContract } from "../data/api";
 import { NaiveContractText } from "../components/NaiveContractText";
 import { VirtualContractText } from "../components/VirtualContractText";
+import { useViewer } from "../state/viewer";
+import { Minimap } from "../components/Minimap";
 
 export function ContractPage() {
   const { id } = useParams<{ id: string }>();
@@ -40,6 +42,7 @@ function ContractContent({ id }: { id: string }) {
   );
   const { summary } = contract;
   const naive = params.get("naive") === "1";
+
   return (
     <article>
       <Link
@@ -72,9 +75,10 @@ function ContractContent({ id }: { id: string }) {
         </div>
         <aside className="lg:sticky lg:top-4 lg:self-start">
           {/* Minimap (M5) and clause panel (M6) go here */}
-          <p className="text-sm text-zinc-500">
-            Clause details will appear here.
-          </p>
+
+          <aside className="lg:sticky lg:top-4 lg:self-start">
+            {!naive && <Minimap contract={contract} />}
+          </aside>
         </aside>
       </div>
     </article>

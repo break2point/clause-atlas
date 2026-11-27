@@ -1,7 +1,8 @@
-import { useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useWindowVirtualizer } from "@tanstack/react-virtual";
 import type { ContractFile, Flag } from "../types";
 import { ContractParagraph } from "./ContractParagraph";
+import { useViewer } from "../state/viewer";
 
 interface Props {
   contract: ContractFile;
@@ -45,6 +46,21 @@ export function VirtualContractText({
 
   const items = virtualizer.getVirtualItems();
   const offset = (items[0]?.start ?? 0) - virtualizer.options.scrollMargin;
+
+  const first = items[0]?.index ?? 0;
+  const last = items[items.length - 1]?.index ?? 0;
+
+  useEffect(() => {
+    useViewer.getState().setRange(first, last);
+  }, [first, last]);
+
+  useEffect(() => {
+    // 'auto' not 'smooth': smooth scrolling is unreliable with measured row heights
+    useViewer
+      .getState()
+      .setScroller((i) => virtualizer.scrollToIndex(i, { align: "start" }));
+    return () => useViewer.getState().setScroller(null);
+  }, [virtualizer]);
 
   return (
     <div
