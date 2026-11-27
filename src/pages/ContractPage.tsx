@@ -2,6 +2,7 @@ import { Suspense, use, useMemo } from "react";
 import { Link, useParams, useSearchParams } from "wouter";
 import { loadContract } from "../data/api";
 import { NaiveContractText } from "../components/NaiveContractText";
+import { VirtualContractText } from "../components/VirtualContractText";
 
 export function ContractPage() {
   const { id } = useParams<{ id: string }>();
@@ -38,7 +39,7 @@ function ContractContent({ id }: { id: string }) {
     [contract],
   );
   const { summary } = contract;
-
+  const naive = params.get("naive") === "1";
   return (
     <article>
       <Link
@@ -55,11 +56,19 @@ function ContractContent({ id }: { id: string }) {
 
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="max-w-prose">
-          <NaiveContractText
-            contract={contract}
-            flagsById={flagsById}
-            selectedFlagId={selectedFlagId}
-          />
+          {naive ? (
+            <NaiveContractText
+              contract={contract}
+              flagsById={flagsById}
+              selectedFlagId={selectedFlagId}
+            />
+          ) : (
+            <VirtualContractText
+              contract={contract}
+              flagsById={flagsById}
+              selectedFlagId={selectedFlagId}
+            />
+          )}
         </div>
         <aside className="lg:sticky lg:top-4 lg:self-start">
           {/* Minimap (M5) and clause panel (M6) go here */}

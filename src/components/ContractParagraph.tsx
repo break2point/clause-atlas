@@ -14,7 +14,7 @@ export const ContractParagraph = memo(function ContractParagraph({
   selectedFlagId,
 }: Props) {
   return (
-    <p className="mb-4 whitespace-pre-wrap">
+    <p className="whitespace-pre-wrap">
       {paragraph.segments.map((seg, i) => {
         if (seg.flagIds.length === 0) return seg.text;
         const primary = flagsById.get(seg.flagIds[0]);

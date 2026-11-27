@@ -13,12 +13,13 @@ export function NaiveContractText({
   return (
     <div className="font-serif text-[0.95rem] leading-relaxed">
       {contract.paragraphs.map((p) => (
-        <ContractParagraph
-          key={p.index}
-          paragraph={p}
-          flagsById={flagsById}
-          selectedFlagId={selectedFlagId}
-        />
+        <div key={p.index} className="pb-4">
+          <ContractParagraph
+            paragraph={p}
+            flagsById={flagsById}
+            selectedFlagId={selectedFlagId}
+          />
+        </div>
       ))}
     </div>
   );
