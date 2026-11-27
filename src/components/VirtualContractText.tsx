@@ -8,6 +8,7 @@ interface Props {
   contract: ContractFile;
   flagsById: Map<string, Flag>;
   selectedFlagId: string | null;
+  onSelectFlag: (id: string) => void;
 }
 
 // Rough first guess at row height before it's measured:
@@ -19,6 +20,7 @@ export function VirtualContractText({
   contract,
   flagsById,
   selectedFlagId,
+  onSelectFlag,
 }: Props) {
   const listRef = useRef<HTMLDivElement>(null);
   const [scrollMargin, setScrollMargin] = useState(0);
@@ -67,6 +69,14 @@ export function VirtualContractText({
       ref={listRef}
       className="font-serif text-[0.95rem] leading-relaxed text-zinc-900"
       style={{ height: virtualizer.getTotalSize(), position: "relative" }}
+      onClick={(e) => {
+        const mark = (e.target as HTMLElement).closest("mark[data-flag-ids]");
+        if (!mark) return;
+        const ids = mark.getAttribute("data-flag-ids")!.split(" ");
+        // Overlapping flags: clicking again cycles through them
+        const i = selectedFlagId ? ids.indexOf(selectedFlagId) : -1;
+        onSelectFlag(ids[(i + 1) % ids.length]);
+      }}
     >
       <div
         style={{

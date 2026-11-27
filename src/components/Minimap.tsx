@@ -88,7 +88,7 @@ export function Minimap({ contract }: { contract: ContractFile }) {
         aria-hidden="true"
         viewBox={`0 0 10 ${BINS}`}
         preserveAspectRatio="none"
-        className="h-[60vh] w-6 cursor-pointer rounded bg-zinc-100"
+        className="h-[40vh] w-6 cursor-pointer rounded bg-zinc-100"
         onClick={handleClick}
       >
         {/* Viewport band: where you are in the document */}

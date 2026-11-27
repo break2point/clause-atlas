@@ -1,10 +1,12 @@
-import { Suspense, use, useMemo } from "react";
+import { Suspense, use, useCallback, useEffect, useMemo } from "react";
 import { Link, useParams, useSearchParams } from "wouter";
 import { loadContract } from "../data/api";
 import { NaiveContractText } from "../components/NaiveContractText";
 import { VirtualContractText } from "../components/VirtualContractText";
-import { useViewer } from "../state/viewer";
+
 import { Minimap } from "../components/Minimap";
+import { useViewer } from "../state/viewer";
+import { ClausePanel } from "../components/ClausePanel";
 
 export function ContractPage() {
   const { id } = useParams<{ id: string }>();
@@ -34,7 +36,7 @@ function ContractSkeleton() {
 
 function ContractContent({ id }: { id: string }) {
   const contract = use(loadContract(id));
-  const [params] = useSearchParams();
+  const [params, setSearchParams] = useSearchParams();
   const selectedFlagId = params.get("flag");
   const flagsById = useMemo(
     () => new Map(contract.flags.map((f) => [f.id, f])),
@@ -42,6 +44,38 @@ function ContractContent({ id }: { id: string }) {
   );
   const { summary } = contract;
   const naive = params.get("naive") === "1";
+
+  const selectedFlag = selectedFlagId
+    ? (flagsById.get(selectedFlagId) ?? null)
+    : null;
+
+  const selectFlag = useCallback(
+    (id: string | null) =>
+      setSearchParams(
+        (prev) => {
+          const next = new URLSearchParams(prev);
+          if (id) next.set("flag", id);
+          else next.delete("flag");
+          return next;
+        },
+        { replace: true }, // selecting flags shouldn't fill up the back-button history
+      ),
+    [setSearchParams],
+  );
+
+  // Scroll to the selected flag, but only if it's not already on screen,
+  // so clicking a visible highlight doesn't make the page jump
+  const scrollToParagraph = useViewer((s) => s.scrollToParagraph);
+  useEffect(() => {
+    if (!selectedFlag || !scrollToParagraph) return;
+    const { start, end } = useViewer.getState().range;
+    if (
+      selectedFlag.paragraphIndex < start + 2 ||
+      selectedFlag.paragraphIndex > end - 2
+    ) {
+      scrollToParagraph(selectedFlag.paragraphIndex);
+    }
+  }, [selectedFlag, scrollToParagraph]);
 
   return (
     <article>
@@ -64,21 +98,26 @@ function ContractContent({ id }: { id: string }) {
               contract={contract}
               flagsById={flagsById}
               selectedFlagId={selectedFlagId}
+              onSelectFlag={selectFlag}
             />
           ) : (
             <VirtualContractText
               contract={contract}
               flagsById={flagsById}
               selectedFlagId={selectedFlagId}
+              onSelectFlag={selectFlag}
             />
           )}
         </div>
-        <aside className="lg:sticky lg:top-4 lg:self-start">
+        <aside className="lg:sticky lg:top-20 lg:self-start">
           {/* Minimap (M5) and clause panel (M6) go here */}
 
-          <aside className="lg:sticky lg:top-4 lg:self-start">
-            {!naive && <Minimap contract={contract} />}
-          </aside>
+          <ClausePanel
+            contract={contract}
+            flag={selectedFlag}
+            onSelect={selectFlag}
+          />
+          {!naive && <Minimap contract={contract} />}
         </aside>
       </div>
     </article>
