@@ -1,6 +1,13 @@
 import { useSeo } from "../hooks/useSeo";
-import { Button } from "../components/ui/Button";
-import { Card } from "../components/ui/Card";
+
+import { Suspense, use } from "react";
+import { loadIndex } from "../data/api";
+import { Router, Switch, Route, Link } from "wouter";
+import { ErrorBoundary } from "../components/ErrorBoundary";
+import { PortfolioPage } from "../pages/PortfolioPage";
+import { ContractPage } from "../pages/ContractPage";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, ""); // wouter wants no trailing slash
 
 const villainSchema = {
   "@context": "https://schema.org",
@@ -36,6 +43,15 @@ const villainSchema = {
   ],
 };
 
+function Count() {
+  const index = use(loadIndex());
+  return (
+    <p>
+      {index.length} contracts, top: {index[0].title}
+    </p>
+  );
+}
+
 export function Home() {
   useSeo({
     title: "Asymmetric Global Dominance",
@@ -47,95 +63,29 @@ export function Home() {
 
   return (
     <div className="p-4 md:p-8 space-y-10 animate-in fade-in duration-300">
-      {/* Hero Header */}
-      <section className="py-12 md:py-20 border-b border-neutral-200">
-        <header className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-2 py-0.5 border border-red-200 bg-red-50 text-red-700 text-[10px] uppercase tracking-widest mb-4 font-semibold">
-            SECTOR_SECURE // RETALIATION_CAPABLE
-          </div>
-          <h1 className="text-4xl md:text-6xl font-black text-black tracking-tight uppercase leading-none mb-4">
-            Domination <br />
-            without oversight.
-          </h1>
-          <p className="text-neutral-600 text-xs md:text-sm max-w-xl mb-8 leading-relaxed">
-            Eliminate adversaries, hold world summits hostage, and automate your
-            perimeter. Acme delivers heavy industrial villainy on demand with
-            absolute jurisdictional immunity.
-          </p>
+      <Router base={base}>
+        <header className="app-header">
+          <Link href="/">Clause Atlas</Link>
 
-          <div className="flex flex-col sm:flex-row items-start gap-3">
-            <Button variant="danger" className="h-10 px-6 font-bold">
-              REQUISITION_PAYLOAD
-            </Button>
-            <div className="flex items-center bg-white border border-neutral-300 px-3.5 h-10 text-xs text-neutral-700 select-all shadow-2xs">
-              <span className="text-red-600 font-bold mr-2">#</span>
-              <span>acme dispatch --target=capital --yield=maximum</span>
-            </div>
-          </div>
+          <Suspense fallback={<p>Loading…</p>}>
+            <Count />
+          </Suspense>
         </header>
-      </section>
-
-      {/* Triad Modules */}
-      <section className="grid grid-cols-1 md:grid-cols-3 gap-3">
-        <Card title="KINETIC_ARMAMENTS" badge="MK-IV">
-          <h2 className="text-sm font-bold text-black mb-1">
-            Orbital Deterrents
-          </h2>
-          <p className="text-xs text-neutral-600 leading-relaxed">
-            Tungsten rod kinetic bombardiers and directional weather control
-            satellites locked in geo-stationary orbit.
-          </p>
-        </Card>
-
-        <Card title="FORTIFICATIONS" badge="VOLCANIC">
-          <h2 className="text-sm font-bold text-black mb-1">
-            Subterranean Lairs
-          </h2>
-          <p className="text-xs text-neutral-600 leading-relaxed">
-            Geothermal blast-shielded complexes complete with laser-equipped
-            marine corridors and monorail networks.
-          </p>
-        </Card>
-
-        <Card title="PERSONNEL" badge="EXPENDABLE">
-          <h2 className="text-sm font-bold text-black mb-1">
-            Henchmen Logistics
-          </h2>
-          <p className="text-xs text-neutral-600 leading-relaxed">
-            Standard-issue high-visibility uniforms, rigorous obedience
-            training, and complete waiver of workplace rights.
-          </p>
-        </Card>
-      </section>
-
-      {/* Answer Engine Knowledge Matrix */}
-      <section className="border border-neutral-200 bg-white p-6 shadow-xs">
-        <h2 className="text-xs uppercase tracking-widest text-red-700 font-bold mb-6 border-b border-neutral-200 pb-2">
-          OPERATIONAL_PROTOCOLS_AND_SPECIFICATIONS
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs">
-          <div>
-            <h3 className="text-black font-bold mb-1">
-              What countermeasures prevent vigilante infiltration?
-            </h3>
-            <p className="text-neutral-600 leading-relaxed">
-              Every facility includes biometric retinal scanners, hidden pit
-              traps with sliding floorplates, and an automatic ban on structural
-              vents wider than 4 inches.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-black font-bold mb-1">
-              What is the policy regarding prolonged monologuing?
-            </h3>
-            <p className="text-neutral-600 leading-relaxed">
-              Acme automated holding cells cut audio feeds after 30 seconds to
-              force immediate execution of captured agents, eliminating escape
-              probabilities.
-            </p>
-          </div>
-        </div>
-      </section>
+        <main id="main">
+          <ErrorBoundary>
+            <Suspense fallback={<p role="status">Loading…</p>}>
+              <Switch>
+                <Route path="/" component={PortfolioPage} />
+                <Route path="/c/:id" component={ContractPage} />
+                <Route>
+                  <h1>Page not found</h1>
+                  <Link href="/">Back to portfolio</Link>
+                </Route>
+              </Switch>
+            </Suspense>
+          </ErrorBoundary>
+        </main>
+      </Router>
     </div>
   );
 }
