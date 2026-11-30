@@ -9,33 +9,32 @@ import { ContractPage } from "../pages/ContractPage";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, ""); // wouter wants no trailing slash
 
-const villainSchema = {
+const defaultSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
       name: "ACME Syndicate",
-      description:
-        "End-to-end tactical infrastructure, orbital deterrents, and automated evil enterprise logistics.",
-      url: "https://acme.syndicate",
+      description: "",
+      url: "",
     },
     {
       "@type": "FAQPage",
       mainEntity: [
         {
           "@type": "Question",
-          name: "What happens if a costumed vigilante infiltrates the facility?",
+          name: "",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "All Acme installations feature automated lockdown protocols, neurotoxin dispersal vents, and reinforced monologuing containment chambers.",
+            text: "",
           },
         },
         {
           "@type": "Question",
-          name: "Are death ray shipments insured against intercept?",
+          name: "",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "All ordnance is shipped via neutral diplomatic pouches and unflagged submersibles with automated scuttling charges.",
+            text: "",
           },
         },
       ],
@@ -58,7 +57,7 @@ export function Home() {
     description:
       "Turnkey villainy solutions. Orbital weaponry, subterranean bunker logistics, and private enforcement legions.",
     canonical: "https://acme.syndicate/",
-    schema: villainSchema,
+    schema: defaultSchema,
   });
 
   return (
