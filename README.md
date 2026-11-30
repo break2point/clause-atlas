@@ -2,7 +2,7 @@
 
 **Find the risky parts of long contracts fast, by zooming in from a whole portfolio to a single clause.**
 
-[Live demo](https://<your-username>.github.io/<your-repo-name>/) · [Try a deep link](https://<your-username>.github.io/<your-repo-name>/c/c443?flag=c443-f005)
+[Live demo](https://break2point.github.io/clause-atlas/) · [Try a deep link](https://break2point.github.io/clause-atlas/c/c443?flag=c443-f005)
 
 ---
 
